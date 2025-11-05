@@ -1,0 +1,10 @@
+[Units]
+Description= Процесс test должен отрабытываться каждую минуту
+
+[Timer]
+OnBootSec=60
+OnUnitActiveSec=60
+Unit=launch_script_monitoring.service
+
+[Install]
+WantedBy=timers.target
